@@ -58,3 +58,7 @@ each output, the CODE pins show bit *t* one cycle later, after edge *t*+1.
   searched again, because the taps are specific to this sequence.
 - **Code length:** edit `N_BITS`. The tap spacing guarantee assumes 2,000 bits.
 - **Output file name:** edit `OUT_FILE` in `lfsr_codes.py`.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
